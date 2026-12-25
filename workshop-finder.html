@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+
 <html lang="en"><head><meta charset="utf-8">
 <title>Workshop finder</title>
 <meta name="claude:search" content="A website for finding a car workshop or mobile mechanic anywhere in Malaysia. Drivers pick a state and town, filter real workshops by distance, problem and opening hours, estimate repair prices, send a request, follow it, and keep a service history; workshop staff answer from a shared desk. Orange dusk scene with a turquoise tow truck. Also a breakdown help, car repair directory or roadside assistance app.">
